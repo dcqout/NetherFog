@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "nonf",
+	"version": "${version}",
+	"name": "Nether fog removed",
+	"description": "Removes fogs with a hotkey.",
+	"authors": [
+		"Dcqout"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/nether-fog-removed",
+		"sources": ""
+	},
+	"license": "MPL-2.0",
+	"icon": "assets/nonf/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"dcq.nonf.NetherFogRemovedClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "nonf.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	}
+}
